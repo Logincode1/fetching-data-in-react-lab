@@ -1,0 +1,139 @@
+#root {
+  background: #242424;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app {
+  background: #242424;
+  min-width: 1200px;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #bebebe;
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 50px;
+}
+
+/* StarshipSearch Styles */
+.starship-search {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #242424;
+  border-radius: 8px;
+}
+
+.search-metadata {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.search-metadata p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  flex: 1;
+  background: #bebebe;
+  padding: 10px;
+  border: 2px solid #a8a5a5;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #32cc0b;
+}
+
+.search-button {
+  padding: 10px 20px;
+  background-color: #1eff008c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+}
+
+.reset-button {
+  padding: 8px 16px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.reset-button:hover {
+  background-color: #545b62;
+}
+
+/* StarshipList Styles */
+.starship-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* StarshipCard Styles */
+.starship-card {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: grid;
+  align-items: center;
+  background-color: #5e5e5e;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.starship-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.starship-card h3 {
+  background: #5e5e5e;
+  min-width: 150px;
+  padding: 5px;
+  margin: 5px 5px 15px 5px;
+  color: #6cf100;
+  font-size: 18px;
+}
+
+.starship-info p {
+  margin: 8px 0;
+  color: #63ff25;
+  text-align: left;
+}
+
+.starship-info strong {
+  color: #333;
+}
